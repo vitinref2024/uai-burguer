@@ -287,8 +287,8 @@ export const SAUCES: SauceItem[] = [
   { id: 'molho-cheddar-cremoso', name: 'Cheddar Cremoso', price: 7.0, available: true, imagem: '', imageUrl: '' },
   { id: 'molho-gorgonzola', name: 'Gorgonzola', price: 6.0, available: true, imagem: '', imageUrl: '' },
   { id: 'molho-maionese-defumada', name: 'Maionese Defumada', price: 3.0, available: true, imagem: '', imageUrl: '' },
-  { id: 'molho-maionese-verde', name: 'Maionese Verde', price: 3.0, available: true, imagem: '', imageUrl: '' },
-  { id: 'molho-maionese-com-bacon', name: 'Maionese com Bacon', price: 5.0, available: true, imagem: '', imageUrl: '' },
+  { id: 'molho-maionese-verde', name: 'Maionese Verde', price: 3.0, available: true, imagem: '/assets/aistudio/Maionse Verde.jpeg', imageUrl: '/assets/aistudio/Maionse Verde.jpeg' },
+  { id: 'molho-maionese-com-bacon', name: 'Baconese', price: 5.0, available: true, imagem: '/assets/aistudio/Baconese.jpeg', imageUrl: '/assets/aistudio/Baconese.jpeg' },
   { id: 'molho-especial', name: 'Molho Especial', price: 5.0, available: true, imagem: '', imageUrl: '' },
   { id: 'molho-barbecue', name: 'Molho Barbecue', price: 5.0, available: true, imagem: '', imageUrl: '' },
 ];

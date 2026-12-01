@@ -36,6 +36,9 @@ test('catalog integrity: burgers, combos, Monte do Seu Jeito, extras, sauces, si
   assert.equal(COMBOS.length, 14);
   assert.equal(EXTRAS.length, 19);
   assert.equal(SAUCES.length, 7);
+  assert.ok(SAUCES.some((s) => s.name === 'Baconese' && s.price === 5));
+  assert.ok(SAUCE_PRODUCTS.some((s) => s.name === 'Baconese' && s.price === 5));
+  assert.equal(SAUCES.some((s) => s.name === 'Maionese com Bacon'), false);
   assert.equal(SIDES.length, 1);
   assert.equal(DRINKS.length, 8);
 
@@ -432,6 +435,8 @@ test('product images: every linked image exists in public/, has no duplicates, a
     ['limoneto-1-5-lt', '/assets/aistudio/limoneto-1-5-lt.jpg'],
     ['pepsi-2lt', '/assets/aistudio/pepsi-2lt.jpg'],
     ['fanta-laranja', '/assets/aistudio/fanta-laranja.jpg'],
+    ['molho-maionese-verde', '/assets/aistudio/Maionse Verde.jpeg'],
+    ['molho-maionese-com-bacon', '/assets/aistudio/Baconese.jpeg'],
   ]);
 
   const allProducts = [
@@ -463,5 +468,5 @@ test('product images: every linked image exists in public/, has no duplicates, a
     }
   }
 
-  assert.equal(linkedPaths.size, 31);
+  assert.equal(linkedPaths.size, 33);
 });
