@@ -329,8 +329,8 @@ export const BURGERS: MenuProduct[] = [
     ],
     nonRemovableIngredients: ['Pão de Brioche', 'Hambúrguer Angus 150g'],
     customizable: true,
-    imagem: '',
-    imageUrl: '',
+    imagem: '/assets/aistudio/Smach Burguer.jpeg',
+    imageUrl: '/assets/aistudio/Smach Burguer.jpeg',
     available: true,
   },
   {
@@ -508,8 +508,8 @@ export const BURGERS: MenuProduct[] = [
     ],
     nonRemovableIngredients: ['Pão de Brioche', 'Hambúrguer Angus 150g'],
     customizable: true,
-    imagem: '',
-    imageUrl: '',
+    imagem: '/assets/aistudio/Monster.jpeg',
+    imageUrl: '/assets/aistudio/Monster.jpeg',
     available: true,
   },
   {
@@ -629,8 +629,8 @@ export const SIDES: MenuProduct[] = [
     description: 'Porção individual de 110g, sequinha e crocante.',
     ingredients: [],
     customizable: false,
-    imagem: '',
-    imageUrl: '',
+    imagem: '/assets/aistudio/Batata Frita 110g.jpeg',
+    imageUrl: '/assets/aistudio/Batata Frita 110g.jpeg',
     available: true,
   },
 ];

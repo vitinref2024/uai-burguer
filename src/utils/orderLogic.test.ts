@@ -409,6 +409,9 @@ test('product images: every linked image exists in public/, has no duplicates, a
     ['onios-burguer', '/assets/aistudio/onions-burguer.jpeg.jpeg'],
     ['american-burguer', '/assets/aistudio/american-burguer.jpeg.jpeg'],
     ['uai-burguer', '/assets/aistudio/uai-burguer.jpeg.jpeg'],
+    ['smach-burguer', '/assets/aistudio/Smach Burguer.jpeg'],
+    ['monster', '/assets/aistudio/Monster.jpeg'],
+    ['batata-frita-110g', '/assets/aistudio/Batata Frita 110g.jpeg'],
     ['combo-american-burguer', '/assets/aistudio/combo-american-burguer.jpeg'],
     ['combo-melt-cheddar', '/assets/aistudio/combo-melt-cheddar.jpeg'],
     ['combo-pineapple-burguer', '/assets/aistudio/combo-pineapple-burguer.jpeg'],
@@ -460,5 +463,5 @@ test('product images: every linked image exists in public/, has no duplicates, a
     }
   }
 
-  assert.equal(linkedPaths.size, 28);
+  assert.equal(linkedPaths.size, 31);
 });
