@@ -35,9 +35,11 @@ test('catalog integrity: burgers, combos, Monte do Seu Jeito, extras, sauces, si
   assert.equal(BURGERS.length, 15);
   assert.equal(COMBOS.length, 14);
   assert.equal(EXTRAS.length, 19);
-  assert.equal(SAUCES.length, 7);
+  assert.equal(SAUCES.length, 8);
   assert.ok(SAUCES.some((s) => s.name === 'Baconese' && s.price === 5));
   assert.ok(SAUCE_PRODUCTS.some((s) => s.name === 'Baconese' && s.price === 5));
+  assert.ok(SAUCES.some((s) => s.name === "Billy Jack (Mc Donald's)" && s.price === 5));
+  assert.ok(SAUCE_PRODUCTS.some((s) => s.name === "Billy Jack (Mc Donald's)" && s.price === 5));
   assert.equal(SAUCES.some((s) => s.name === 'Maionese com Bacon'), false);
   assert.equal(SIDES.length, 1);
   assert.equal(DRINKS.length, 8);
@@ -412,6 +414,7 @@ test('product images: every linked image exists in public/, has no duplicates, a
     ['onios-burguer', '/assets/aistudio/onions-burguer.jpeg.jpeg'],
     ['american-burguer', '/assets/aistudio/american-burguer.jpeg.jpeg'],
     ['uai-burguer', '/assets/aistudio/uai-burguer.jpeg.jpeg'],
+    ['texas', '/assets/aistudio/TEXAS.jpeg'],
     ['smach-burguer', '/assets/aistudio/Smach Burguer.jpeg'],
     ['monster', '/assets/aistudio/Monster.jpeg'],
     ['batata-frita-110g', '/assets/aistudio/Batata Frita 110g.jpeg'],
@@ -425,6 +428,7 @@ test('product images: every linked image exists in public/, has no duplicates, a
     ['combo-classico', '/assets/aistudio/combo-classico.jpeg'],
     ['combo-smach-burger', '/assets/aistudio/combo-smach-burguer.jpeg'],
     ['combo-texas', '/assets/aistudio/Combo Texas.jpeg'],
+    ['combo-dallas-burguer', '/assets/aistudio/Combo Dallas Burguer.jpeg'],
     ['combo-morangueti', '/assets/aistudio/Combo Morangueti.jpeg'],
     ['combo-austin', '/assets/aistudio/Combo Austin.jpeg'],
     ['coca-cola-lata-350ml', '/assets/aistudio/coca-cola-lata-350ml.jpg'],
@@ -437,6 +441,8 @@ test('product images: every linked image exists in public/, has no duplicates, a
     ['fanta-laranja', '/assets/aistudio/fanta-laranja.jpg'],
     ['molho-maionese-verde', '/assets/aistudio/Maionse Verde.jpeg'],
     ['molho-maionese-com-bacon', '/assets/aistudio/Baconese.jpeg'],
+    ['molho-barbecue', '/assets/aistudio/Molho Barbecue.jpeg'],
+    ['molho-billy-jack', "/assets/aistudio/Billy Jack (Mc Donald's).jpeg"],
   ]);
 
   const allProducts = [
@@ -468,5 +474,5 @@ test('product images: every linked image exists in public/, has no duplicates, a
     }
   }
 
-  assert.equal(linkedPaths.size, 33);
+  assert.equal(linkedPaths.size, 37);
 });

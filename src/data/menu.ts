@@ -177,7 +177,12 @@ const COMBO_CATALOG: [string, string, number, string?][] = [
     56,
     '/assets/aistudio/combo-pineapple-burguer.jpeg',
   ],
-  ['combo-dallas-burguer', 'Combo Dallas Burguer', 58],
+  [
+    'combo-dallas-burguer',
+    'Combo Dallas Burguer',
+    58,
+    '/assets/aistudio/Combo Dallas Burguer.jpeg',
+  ],
   [
     'combo-uai-burguer',
     'Combo Uai Burguer',
@@ -290,7 +295,8 @@ export const SAUCES: SauceItem[] = [
   { id: 'molho-maionese-verde', name: 'Maionese Verde', price: 3.0, available: true, imagem: '/assets/aistudio/Maionse Verde.jpeg', imageUrl: '/assets/aistudio/Maionse Verde.jpeg' },
   { id: 'molho-maionese-com-bacon', name: 'Baconese', price: 5.0, available: true, imagem: '/assets/aistudio/Baconese.jpeg', imageUrl: '/assets/aistudio/Baconese.jpeg' },
   { id: 'molho-especial', name: 'Molho Especial', price: 5.0, available: true, imagem: '', imageUrl: '' },
-  { id: 'molho-barbecue', name: 'Molho Barbecue', price: 5.0, available: true, imagem: '', imageUrl: '' },
+  { id: 'molho-barbecue', name: 'Molho Barbecue', price: 5.0, available: true, imagem: '/assets/aistudio/Molho Barbecue.jpeg', imageUrl: '/assets/aistudio/Molho Barbecue.jpeg' },
+  { id: 'molho-billy-jack', name: "Billy Jack (Mc Donald's)", price: 5.0, available: true, imagem: "/assets/aistudio/Billy Jack (Mc Donald's).jpeg", imageUrl: "/assets/aistudio/Billy Jack (Mc Donald's).jpeg" },
 ];
 
 /**
@@ -350,8 +356,8 @@ export const BURGERS: MenuProduct[] = [
     nonRemovableIngredients: ['Pão de Brioche ou Pão Australiano', 'Frango Grelhado'],
     breadOptions: ['Pão de Brioche', 'Pão Australiano'],
     customizable: true,
-    imagem: '',
-    imageUrl: '',
+    imagem: '/assets/aistudio/TEXAS.jpeg',
+    imageUrl: '/assets/aistudio/TEXAS.jpeg',
     available: true,
   },
   {
