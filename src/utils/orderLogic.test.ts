@@ -34,13 +34,16 @@ import { formatBRL, formatPhoneBR, parseBRLInput } from './format';
 test('catalog integrity: burgers, combos, Monte do Seu Jeito, extras, sauces, sides, and drinks match exact prices', () => {
   assert.equal(BURGERS.length, 15);
   assert.equal(COMBOS.length, 14);
-  assert.equal(EXTRAS.length, 19);
-  assert.equal(SAUCES.length, 8);
+  assert.equal(EXTRAS.length, 18);
+  assert.equal(EXTRAS.some((e) => e.name === 'Crocanhase Frito'), false);
+  assert.equal(SAUCES.length, 7);
   assert.ok(SAUCES.some((s) => s.name === 'Baconese' && s.price === 5));
   assert.ok(SAUCE_PRODUCTS.some((s) => s.name === 'Baconese' && s.price === 5));
   assert.ok(SAUCES.some((s) => s.name === "Billy Jack (Mc Donald's)" && s.price === 5));
   assert.ok(SAUCE_PRODUCTS.some((s) => s.name === "Billy Jack (Mc Donald's)" && s.price === 5));
   assert.equal(SAUCES.some((s) => s.name === 'Maionese com Bacon'), false);
+  assert.equal(SAUCES.some((s) => s.name === 'Molho Especial'), false);
+  assert.equal(SAUCE_PRODUCTS.some((s) => s.name === 'Molho Especial'), false);
   assert.equal(SIDES.length, 1);
   assert.equal(DRINKS.length, 8);
 
@@ -115,7 +118,7 @@ test('catalog integrity: burgers, combos, Monte do Seu Jeito, extras, sauces, si
   const coca25 = DRINKS.find((d) => d.name === 'Coca-Cola 2,5 L');
   assert.equal(coca25?.price, 17);
   const limoneto = DRINKS.find((d) => d.name === 'Limoneto 1,5 LT');
-  assert.equal(limoneto?.price, 8);
+  assert.equal(limoneto?.price, 13);
 });
 
 test('combos calculate in the cart and include their composition in WhatsApp orders', () => {
