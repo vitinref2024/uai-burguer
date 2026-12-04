@@ -170,7 +170,12 @@ const COMBO_CATALOG: [string, string, number, string?][] = [
     48,
     '/assets/aistudio/Combo Texas.jpeg',
   ],
-  ['combo-hollywood', 'Combo Hollywood', 57],
+  [
+    'combo-hollywood',
+    'Combo Hollywood',
+    57,
+    '/assets/aistudio/Combo Hollywood.jpeg',
+  ],
   [
     'combo-pineapple-burguer',
     'Combo Pineapple Burguer',
@@ -295,6 +300,8 @@ export const SAUCES: SauceItem[] = [
   { id: 'molho-maionese-com-bacon', name: 'Baconese', price: 5.0, available: true, imagem: '/assets/aistudio/Baconese.jpeg', imageUrl: '/assets/aistudio/Baconese.jpeg' },
   { id: 'molho-barbecue', name: 'Molho Barbecue', price: 5.0, available: true, imagem: '/assets/aistudio/Molho Barbecue.jpeg', imageUrl: '/assets/aistudio/Molho Barbecue.jpeg' },
   { id: 'molho-billy-jack', name: "Billy Jack (Mc Donald's)", price: 5.0, available: true, imagem: "/assets/aistudio/Billy Jack (Mc Donald's).jpeg", imageUrl: "/assets/aistudio/Billy Jack (Mc Donald's).jpeg" },
+  { id: 'molho-catupiry', name: 'Catupiry', price: 7.0, available: true, imagem: '', imageUrl: '' },
+  { id: 'molho-cream-chesse', name: 'Cream Chesse', price: 8.0, available: true, imagem: '', imageUrl: '' },
 ];
 
 /**
@@ -471,8 +478,8 @@ export const BURGERS: MenuProduct[] = [
     ],
     nonRemovableIngredients: ['Pão de Brioche', 'Hambúrguer Angus 150g'],
     customizable: true,
-    imagem: '',
-    imageUrl: '',
+    imagem: '/assets/aistudio/HOLLYWOOD.jpeg',
+    imageUrl: '/assets/aistudio/HOLLYWOOD.jpeg',
     available: true,
   },
   {
@@ -550,8 +557,8 @@ export const BURGERS: MenuProduct[] = [
     ],
     nonRemovableIngredients: ['Pão de Brioche', 'Hambúrguer Angus 150g'],
     customizable: true,
-    imagem: '',
-    imageUrl: '',
+    imagem: '/assets/aistudio/DALLA´S BURGUER.jpeg',
+    imageUrl: '/assets/aistudio/DALLA´S BURGUER.jpeg',
     available: true,
   },
   {

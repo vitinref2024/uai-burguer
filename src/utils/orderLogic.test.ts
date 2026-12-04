@@ -36,11 +36,15 @@ test('catalog integrity: burgers, combos, Monte do Seu Jeito, extras, sauces, si
   assert.equal(COMBOS.length, 14);
   assert.equal(EXTRAS.length, 18);
   assert.equal(EXTRAS.some((e) => e.name === 'Crocanhase Frito'), false);
-  assert.equal(SAUCES.length, 7);
+  assert.equal(SAUCES.length, 9);
   assert.ok(SAUCES.some((s) => s.name === 'Baconese' && s.price === 5));
   assert.ok(SAUCE_PRODUCTS.some((s) => s.name === 'Baconese' && s.price === 5));
   assert.ok(SAUCES.some((s) => s.name === "Billy Jack (Mc Donald's)" && s.price === 5));
   assert.ok(SAUCE_PRODUCTS.some((s) => s.name === "Billy Jack (Mc Donald's)" && s.price === 5));
+  assert.ok(SAUCES.some((s) => s.name === 'Catupiry' && s.price === 7));
+  assert.ok(SAUCE_PRODUCTS.some((s) => s.name === 'Catupiry' && s.price === 7));
+  assert.ok(SAUCES.some((s) => s.name === 'Cream Chesse' && s.price === 8));
+  assert.ok(SAUCE_PRODUCTS.some((s) => s.name === 'Cream Chesse' && s.price === 8));
   assert.equal(SAUCES.some((s) => s.name === 'Maionese com Bacon'), false);
   assert.equal(SAUCES.some((s) => s.name === 'Molho Especial'), false);
   assert.equal(SAUCE_PRODUCTS.some((s) => s.name === 'Molho Especial'), false);
@@ -418,6 +422,8 @@ test('product images: every linked image exists in public/, has no duplicates, a
     ['american-burguer', '/assets/aistudio/american-burguer.jpeg.jpeg'],
     ['uai-burguer', '/assets/aistudio/uai-burguer.jpeg.jpeg'],
     ['texas', '/assets/aistudio/TEXAS.jpeg'],
+    ['hollywood', '/assets/aistudio/HOLLYWOOD.jpeg'],
+    ['dallas-burguer', '/assets/aistudio/DALLA´S BURGUER.jpeg'],
     ['smach-burguer', '/assets/aistudio/Smach Burguer.jpeg'],
     ['monster', '/assets/aistudio/Monster.jpeg'],
     ['batata-frita-110g', '/assets/aistudio/Batata Frita 110g.jpeg'],
@@ -431,6 +437,7 @@ test('product images: every linked image exists in public/, has no duplicates, a
     ['combo-classico', '/assets/aistudio/combo-classico.jpeg'],
     ['combo-smach-burger', '/assets/aistudio/combo-smach-burguer.jpeg'],
     ['combo-texas', '/assets/aistudio/Combo Texas.jpeg'],
+    ['combo-hollywood', '/assets/aistudio/Combo Hollywood.jpeg'],
     ['combo-dallas-burguer', '/assets/aistudio/Combo Dallas Burguer.jpeg'],
     ['combo-morangueti', '/assets/aistudio/Combo Morangueti.jpeg'],
     ['combo-austin', '/assets/aistudio/Combo Austin.jpeg'],
@@ -477,5 +484,5 @@ test('product images: every linked image exists in public/, has no duplicates, a
     }
   }
 
-  assert.equal(linkedPaths.size, 37);
+  assert.equal(linkedPaths.size, 40);
 });
